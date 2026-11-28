@@ -25,7 +25,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lawinengefahr für Siedlungen',de,Impacts,#4287f5,#6399d6,1,0.017139654024957
 'Notfallausrüstung Skitour',de,Mitigation,#9e3215,#d65a18,1,0.0171202082009786
 'Rettungseinsatz Lawine',de,Impacts,#4287f5,#639fd8,1,0.0167045100674971
-'Bauen im Lawinengebiet',de,Adaptation,#157a2c,#2ea444,1,0.015981569293540835
+'Bauen im Lawinengebiet',de,Adaptation,#157a2c,#2ea444,1,0.0159815692935408
 'Lawinenkegel',de,Hazard,#4287f5,#02a678,1,0.0159375754480464
 'Anrissgebiet Lawine',de,Causes,#a89216,#d8c374,1,0.0159093739077921
 'Erfroren Lawine',de,Impacts,#4287f5,#638ed4,1,0.0157258166916608
@@ -49,7 +49,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sachschäden Lawinen',de,Impacts,#4287f5,#63a8db,1,0.0097309303779018
 'Katastrophenvorsorge Lawinen',de,Adaptation,#157a2c,#6aea76,1,0.0096468458126952
 'Neuschneeschicht Instabilität',de,Causes,#a89216,#d9c577,1,0.0095301977281233
-'Felslawine',de,Hazard,#4287f5,#026678,1,0.0094778589108282
 'Verkehrsunterbrechung Lawine',de,Impacts,#4287f5,#6396d5,1,0.0094306284981279
 'Lawinenanpassung',de,Adaptation,#157a2c,#1b8f35,1,0.0094306284981279
 'Resilienz gegenüber Lawinen',de,Adaptation,#157a2c,#70f17b,1,0.0092530970040138
@@ -66,6 +65,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Auslaufgebiet Lawine',de,Hazard,#4287f5,#025f78,1,0.0083047926134542
 'Raumplanung Lawinen',de,Adaptation,#157a2c,#34ab49,1,0.0083011818682798
 'Lawinenrucksack',de,Mitigation,#9e3215,#d64f18,1,0.0082493907929332
+'Felslawine',de,Hazard,#4287f5,#026678,1,0.008056180074203969
 'Schneebretterkennungssystem',de,Mitigation,#9e3215,#d64218,1,0.0080160342234087
 'Lawinenschäden',de,Impacts,#4287f5,#6393d4,1,0.0074347911644224
 'Sturzbahn Lawine',de,Causes,#a89216,#e2cb89,1,0.0071285657538294
