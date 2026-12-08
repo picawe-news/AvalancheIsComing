@@ -11,7 +11,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Skifahrer Lawine',de,Causes,#a89216,#c7b34a,1,0.0247999131929346
 'Risikomanagement Lawinen',de,Adaptation,#157a2c,#22963a,1,0.0222920788641209
 'Lawine Klimawandel',de,Causes,#a89216,#d8c379,1,0.0208314305108251
-'Erwärmung Lawinen',de,Causes,#a89216,#d1bb5e,1,0.01967740772400326
+'Erwärmung Lawinen',de,Causes,#a89216,#d1bb5e,1,0.0196774077240032
 'Lawinenkatastrophe',de,Impacts,#4287f5,#639cd7,1,0.0195790094842583
 'Schutzwald Lawinen',de,Mitigation,#9e3215,#d64a18,1,0.0195346988011806
 'Klimawandel Lawinengefahr',de,Adaptation,#157a2c,#4cc75d,1,0.019285108577025
@@ -39,7 +39,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Eislawine',de,Hazard,#4287f5,#025678,1,0.011524211790942
 'Nassschneelawine',de,Hazard,#4287f5,#026f78,1,0.0114945226483797
 'Schwimmschnee Schicht',de,Causes,#a89216,#e0cd8b,1,0.0107765300485898
-'Lawinenanriss',de,Hazard,#4287f5,#02b678,1,0.010434343430058
 'Staublawine',de,Hazard,#4287f5,#023678,1,0.0104102337847057
 'Grundlawine',de,Hazard,#4287f5,#024678,1,0.010195347500465
 'Nachhaltige Schutzmaßnahmen Lawinen',de,Adaptation,#157a2c,#64e371,1,0.0100405946213767
@@ -56,6 +55,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lawinenverbauung Stahl',de,Mitigation,#9e3215,#d64618,1,0.0091888175109965
 'Lawinenübung',de,Mitigation,#9e3215,#d65618,1,0.0089712071452593
 'Bewusstseinsbildung Lawinen',de,Adaptation,#157a2c,#40b953,1,0.0089612306995786
+'Lawinenanriss',de,Hazard,#4287f5,#02b678,1,0.0088691919155493
 'Lawinensprengung',de,Mitigation,#9e3215,#d63518,1,0.0087602037495427
 'Sicherheitsausrüstung Lawine',de,Mitigation,#9e3215,#d65218,1,0.0087153393904917
 'Anpassung an Lawinengefahr',de,Adaptation,#157a2c,#289d3f,1,0.0087051955367335
