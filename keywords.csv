@@ -28,10 +28,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bauen im Lawinengebiet',de,Adaptation,#157a2c,#2ea444,1,0.0159815692935408
 'Lawinenkegel',de,Hazard,#4287f5,#02a678,1,0.0159375754480464
 'Anrissgebiet Lawine',de,Causes,#a89216,#d8c374,1,0.0159093739077921
-'Erfroren Lawine',de,Impacts,#4287f5,#638ed4,1,0.0157258166916608
 'Lawinenlagebericht',de,Mitigation,#9e3215,#d63e18,1,0.0150168250044972
 'Lawinenopfer',de,Impacts,#4287f5,#638ed1,1,0.0149245209308841
 'Brettlawine',de,Hazard,#4287f5,#028678,1,0.0141286337232752
+'Erfroren Lawine',de,Impacts,#4287f5,#638ed4,1,0.013366944187911681
 'Monitoring Lawinenaktivität',de,Adaptation,#157a2c,#52ce62,1,0.0132021659381425
 'Lawinenauslösung durch Mensch',de,Causes,#a89216,#f3e4c4,1,0.0132021659381425
 'Lawinenverschüttetensuchgerät',de,Mitigation,#9e3215,#d64118,1,0.0129076031255793
