@@ -24,7 +24,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lawinengefahr für Siedlungen',de,Impacts,#4287f5,#6399d6,1,0.017139654024957
 'Notfallausrüstung Skitour',de,Mitigation,#9e3215,#d65a18,1,0.0171202082009786
 'Rettungseinsatz Lawine',de,Impacts,#4287f5,#639fd8,1,0.0167045100674971
-'Lawinenkatastrophe',de,Impacts,#4287f5,#639cd7,1,0.016642158061619557
+'Lawinenkatastrophe',de,Impacts,#4287f5,#639cd7,1,0.0166421580616195
 'Bauen im Lawinengebiet',de,Adaptation,#157a2c,#2ea444,1,0.0159815692935408
 'Lawinenkegel',de,Hazard,#4287f5,#02a678,1,0.0159375754480464
 'Anrissgebiet Lawine',de,Causes,#a89216,#d8c374,1,0.0159093739077921
@@ -36,12 +36,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lawinenauslösung durch Mensch',de,Causes,#a89216,#f3e4c4,1,0.0132021659381425
 'Lawinenverschüttetensuchgerät',de,Mitigation,#9e3215,#d64118,1,0.0129076031255793
 'Windverfrachtung Schnee',de,Causes,#a89216,#c6ad3d,1,0.0117527931231781
-'Eislawine',de,Hazard,#4287f5,#025678,1,0.011524211790942
 'Nassschneelawine',de,Hazard,#4287f5,#026f78,1,0.0114945226483797
 'Schwimmschnee Schicht',de,Causes,#a89216,#e0cd8b,1,0.0107765300485898
 'Staublawine',de,Hazard,#4287f5,#023678,1,0.0104102337847057
 'Grundlawine',de,Hazard,#4287f5,#024678,1,0.010195347500465
 'Nachhaltige Schutzmaßnahmen Lawinen',de,Adaptation,#157a2c,#64e371,1,0.0100405946213767
+'Eislawine',de,Hazard,#4287f5,#025678,1,0.009795580022300701
 'Vibrationen im Schnee',de,Causes,#a89216,#f9eccf,1,0.0097846783561715
 'Lawinenpiepser',de,Mitigation,#9e3215,#d64b18,1,0.0097617437233315
 'Katastrophenvorsorge Lawinen',de,Adaptation,#157a2c,#6aea76,1,0.0096468458126952
