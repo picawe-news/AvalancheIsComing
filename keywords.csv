@@ -27,7 +27,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bauen im Lawinengebiet',de,Adaptation,#157a2c,#2ea444,1,0.0159815692935408
 'Lawinenkegel',de,Hazard,#4287f5,#02a678,1,0.0159375754480464
 'Anrissgebiet Lawine',de,Causes,#a89216,#d8c374,1,0.0159093739077921
-'Lawinensuchhunde',de,Mitigation,#9e3215,#d64718,1,0.015017518031475314
+'Lawinensuchhunde',de,Mitigation,#9e3215,#d64718,1,0.0150175180314753
 'Lawinenlagebericht',de,Mitigation,#9e3215,#d63e18,1,0.0150168250044972
 'Lawinenopfer',de,Impacts,#4287f5,#638ed1,1,0.0149245209308841
 'Brettlawine',de,Hazard,#4287f5,#028678,1,0.0141286337232752
@@ -65,10 +65,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Katastrophenvorsorge Lawinen',de,Adaptation,#157a2c,#6aea76,1,0.0081998189407909
 'Felslawine',de,Hazard,#4287f5,#026678,1,0.0080561800742039
 'Verkehrsunterbrechung Lawine',de,Impacts,#4287f5,#6396d5,1,0.0080160342234087
-'Schneebretterkennungssystem',de,Mitigation,#9e3215,#d64218,1,0.0080160342234087
 'Lawinenschäden',de,Impacts,#4287f5,#6393d4,1,0.0074347911644224
 'Sturzbahn Lawine',de,Causes,#a89216,#e2cb89,1,0.0071285657538294
 'Lockerschneelawine',de,Hazard,#4287f5,#023f78,1,0.007059073721436
+'Schneebretterkennungssystem',de,Mitigation,#9e3215,#d64218,1,0.006813629089897394
 'Schneenetze',de,Mitigation,#9e3215,#d64e18,1,0.0066826905088521
 'Mischlawine',de,Hazard,#4287f5,#027678,1,0.0065772588499763
 'Langfristige Prävention Lawinen',de,Adaptation,#157a2c,#5edc6c,1,0.0064079911589843
