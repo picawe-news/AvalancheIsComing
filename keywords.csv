@@ -36,12 +36,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lawinenverschüttetensuchgerät',de,Mitigation,#9e3215,#d64118,1,0.0129076031255793
 'Windverfrachtung Schnee',de,Causes,#a89216,#c6ad3d,1,0.0117527931231781
 'Nassschneelawine',de,Hazard,#4287f5,#026f78,1,0.0114945226483797
-'Monitoring Lawinenaktivität',de,Adaptation,#157a2c,#52ce62,1,0.0112218410474211
 'Schwimmschnee Schicht',de,Causes,#a89216,#e0cd8b,1,0.0107765300485898
 'Staublawine',de,Hazard,#4287f5,#023678,1,0.0104102337847057
 'Grundlawine',de,Hazard,#4287f5,#024678,1,0.010195347500465
 'Nachhaltige Schutzmaßnahmen Lawinen',de,Adaptation,#157a2c,#64e371,1,0.0100405946213767
 'Lawinenpiepser',de,Mitigation,#9e3215,#d64b18,1,0.0097617437233315
+'Monitoring Lawinenaktivität',de,Adaptation,#157a2c,#52ce62,1,0.009538564890307934
 'Neuschneeschicht Instabilität',de,Causes,#a89216,#d9c577,1,0.0095301977281233
 'Lawinenanpassung',de,Adaptation,#157a2c,#1b8f35,1,0.0094306284981279
 'Schutzkonzepte Lawinen',de,Adaptation,#157a2c,#3ab24e,1,0.0092457142138509
@@ -56,7 +56,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lawinenwarnsystem',de,Mitigation,#9e3215,#d63a18,1,0.0086326522405941
 'Schneerutsch',de,Hazard,#4287f5,#029678,1,0.0085900339014258
 'Gleitschneelawine',de,Hazard,#4287f5,#027f78,1,0.0083456702795681
-'Eislawine',de,Hazard,#4287f5,#025678,1,0.008326243018955595
+'Eislawine',de,Hazard,#4287f5,#025678,1,0.0083262430189555
 'Vibrationen im Schnee',de,Causes,#a89216,#f9eccf,1,0.0083169766027457
 'Auslaufgebiet Lawine',de,Hazard,#4287f5,#025f78,1,0.0083047926134542
 'Sachschäden Lawinen',de,Impacts,#4287f5,#63a8db,1,0.0082712908212165
